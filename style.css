@@ -1,56 +1,18 @@
-body {
-    font-family: Arial;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    background: #5c1616;
+body{
+    background-color: aqua
 }
 
-.box {
-    width: 350px;
-    padding: 25px;
-    background: #1e1e1e;
-    border-radius: 15px;
-    text-align: center;
-    box-shadow: 0 0 20px #00ffd9;
-    animation: glow 2s infinite alternate;
-}
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
 
 @keyframes glow {
     from {
-        box-shadow: 0 0 10px #00ffd9;
+        box-shadow: 0 0 10px #00eaff;
     }
 
     to {
-        box-shadow: 0 0 25px #00bfff;
+        box-shadow: 0 0 25px #00aaff;
     }
-}
-
-#output {
-    width: 100%;
-    height: 45px;
-    background: #000;
-    color: #00ffd9;
-    font-size: 20px;
-    border-radius: 10px;
-    margin-bottom: 20px;
-    line-height: 45px;
-    letter-spacing: 2px;
-}
-
-button {
-    padding: 12px 25px;
-    font-size: 18px;
-    background: #00ffd9;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: 0.3s;
-    width: 100%;
-}
-
-button:hover {
-    background: #00bfff;
-    transform: scale(1.05);
 }

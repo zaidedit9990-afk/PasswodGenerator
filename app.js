@@ -1,4 +1,5 @@
-function generatePassword() {
+function generatePassword(box) {
+
     let passValues = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz123456789!@#$%^&*(){[";
     let passLength = 12;
     let pass = "";
@@ -8,6 +9,5 @@ function generatePassword() {
         pass += passValues[randomNum];
     }
 
-    // Box ke andar dikhao — page par kahi aur nahi
-    document.getElementById("output").innerText = pass;
+    box.innerText = pass;
 }
